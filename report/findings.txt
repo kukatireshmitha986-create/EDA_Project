@@ -1,0 +1,32 @@
+HEART DISEASE EXPLORATORY DATA ANALYSIS (EDA)
+
+DATASET OVERVIEW
+
+The Heart Disease dataset contains 303 patient records and 14 attributes related to heart health, including age, sex, cholesterol level, blood pressure, and heart disease status.
+
+DATA CLEANING
+
+1. The dataset was loaded using Pandas.
+2. Missing values represented by '?' were identified and handled.
+3. Missing values were replaced using the median of the respective columns.
+4. The dataset was checked for inconsistencies before visualization.
+
+VISUALIZATIONS CREATED
+
+1. Age Distribution
+2. Gender Distribution
+3. Heart Disease Count
+4. Correlation Heatmap
+5. Age vs Cholesterol Scatter Plot
+
+KEY FINDINGS
+
+1. Most patients belong to the age group of 40–60 years.
+2. Male patients are more represented than female patients.
+3. Cholesterol levels vary among different age groups.
+4. Several features show correlation with heart disease.
+5. The dataset contains valuable information for analyzing heart disease patterns.
+
+CONCLUSION
+
+Exploratory Data Analysis was performed on the Heart Disease dataset using Python. Various visualizations helped identify trends, distributions, and relationships among variables. An interactive dashboard was developed using Streamlit to present insights effectively. The analysis can serve as a foundation for future machine learning models and healthcare research.
